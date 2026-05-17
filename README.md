@@ -62,4 +62,4 @@ jupyter notebook
 
 ## Internship
 
-Project completed as part of the internship at [Cognetix Technology](https://www.cognetix.com/?utm_source=chatgpt.com).
+Project completed as part of the internship
